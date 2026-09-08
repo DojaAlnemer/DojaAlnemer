@@ -29,14 +29,14 @@
 
 **𝗠𝘆 𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸**:
   
-  [![My Skills](https://skillicons.dev/icons?i=anaconda,arduino,aws,bash,cpp,css,figma,github,html,java,js,linux,notion,mysql,php,powershell,py,pycharm,sklearn,supabase,ubuntu,vscode)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=anaconda,arduino,aws,bash,cpp,css,figma,github,html,java,js,linux,notion,mysql,php,powershell,py,pycharm,sklearn,supabase,ubuntu,visualstudio,vscode)](https://skillicons.dev)
   
 
 **𝗖𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴**:
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=arch,nextjs,nodejs,react)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=arch,nextjs,nodejs,react, dotnet, )](https://skillicons.dev)
 
   </div>
 </br></div>
