@@ -36,7 +36,7 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=arch,nextjs,nodejs,react,dotnet)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=dotnet)](https://skillicons.dev)
 
   </div>
 </br></div>
