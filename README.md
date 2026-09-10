@@ -1,5 +1,4 @@
 <h1 align="center">─═✩✧═─ 𝕀'𝕞 𝔻𝕠𝕛𝕒 @𝔻𝕠𝕛𝕒𝔸𝕝𝕟𝕖𝕞𝕖𝕣 ─═✧✩═─</h1>
-<h3 align="center">𝗙𝗿𝗲𝘀𝗵 𝗖𝗼𝗺𝗽𝘂𝘁𝗲𝗿 𝗜𝗻𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻 𝗦𝘆𝘀𝘁𝗲𝗺𝘀 𝗚𝗿𝗮𝗱𝘂𝗮𝘁𝗲</h3>
 <div align="center">
 <img  src="https://i.pinimg.com/originals/86/07/7a/86077a5378ad64b22261ee0913924bfe.gif" alt="Divider" Height="150px"> 
 </div>
